@@ -1,0 +1,6 @@
+SYNTHETIC DEMO RUN (seed=42)
+Calibration days 1-240, validation days 241-365, k=0.15
+Validation NSE linear reservoir: 0.955
+Validation KGE linear reservoir: 0.916
+Validation NSE persistence baseline: 0.632
+Validation KGE persistence baseline: 0.816

@@ -20,6 +20,8 @@ Acting like an orchestrated team of specialized agents, it handles outline gener
 
 ## Installation
 
+> **Quick setup:** `bash scripts/setup_paper_orchestra.sh` creates the Python 3.11 environment, installs dependencies and LaTeX, and runs an offline smoke test. See [docs/RESEARCH_SETUP_GUIDE.md](docs/RESEARCH_SETUP_GUIDE.md) for API keys, the UI, importing existing projects (PDF/CSV/Excel/LaTeX/BibTeX), and the `elsevier_journal` template.
+
 1.  **Environment Setup**: The project relies on a Conda environment named `paper_orchestra`. You can set up a similar environment with Python 3.11 and install the required dependencies.
     ```bash
     conda create -n paper_orchestra python=3.11
