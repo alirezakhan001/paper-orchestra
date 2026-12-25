@@ -142,12 +142,25 @@ def render_sidebar():
         except Exception as exception_object:
             st.sidebar.error(f"Error loading example: {exception_object}")
 
-    models = ["gemini-3.1-pro-preview", "gemini-3-flash-preview"]
+    models = [
+        m.strip()
+        for m in os.getenv(
+            "PAPER_ORCHESTRA_MODELS", "gemini-3.1-pro-preview,gemini-3-flash-preview"
+        ).split(",")
+        if m.strip()
+    ]
     selected_model = st.sidebar.selectbox(
         "Select Model", models, disabled=st.session_state.locked
     )
 
-    templates = ["cvpr2025", "iclr2025"]
+    templates_root = os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "templates"
+    )
+    templates = sorted(
+        d
+        for d in os.listdir(templates_root)
+        if os.path.isfile(os.path.join(templates_root, d, "template.tex"))
+    )
     selected_template = st.sidebar.selectbox(
         "Select Template", templates, disabled=st.session_state.locked
     )

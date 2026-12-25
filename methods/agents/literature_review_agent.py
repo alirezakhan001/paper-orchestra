@@ -454,8 +454,8 @@ class HybridLiteratureAgent:
             CUTOFF DATE: Published BEFORE {cutoff_date}
             
             INSTRUCTIONS:
-            1. Use Google Search to find REAL papers (ArXiv, CVPR, NeurIPS, ICML, ICLR, etc.).
-            2. Only return papers published in top-tier conferences or journals, or highly-cited works, or the exact state-of-the-art relevant to the task.
+            1. Use Google Search to find REAL papers (peer-reviewed journals, conference proceedings, ArXiv, or authoritative technical reports relevant to the research field).
+            2. Only return papers published in top-tier conferences or journals of the research field, or highly-cited works, or the exact state-of-the-art relevant to the task.
 
             YOU MUST return the results in json format (```json content```) following this schema:
             {DiscoveryResult.model_json_schema()}
